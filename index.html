@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PNG Peel — turn a picture into SVG layers</title>
+  <meta name="description" content="PNG Peel is a Mac app that turns a flat PNG, WebP or JPEG into an SVG with every part on its own named layer — then lets you move, reshape, recolour and crop them. Free for 7 days, then £6.99 once.">
+  <meta name="theme-color" content="#171823">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PNG Peel — turn a picture into SVG layers">
+  <meta property="og:description" content="A Mac app that peels a flat picture into named SVG layers you can move, reshape, recolour and crop. Free for 7 days, then £6.99 once.">
+  <meta property="og:url" content="https://lillystonks.github.io/png-peel-website/">
+  <meta property="og:image" content="https://lillystonks.github.io/png-peel-website/assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://lillystonks.github.io/png-peel-website/">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" as="image" href="assets/shots/layers.jpg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the page</a>
+
+  <header class="top" id="top">
+    <div class="wrap top-row">
+      <a class="brand" href="#top" aria-label="PNG Peel, top of page">
+        <img src="assets/onion.svg" alt="" width="34" height="34">
+        <span>PNG Peel</span>
+      </a>
+      <nav class="top-nav" aria-label="Sections">
+        <a href="#peel">Layers</a>
+        <a href="#tools">Tools</a>
+        <a href="#colour">Colour</a>
+        <a href="#price">Price</a>
+        <a href="#questions">Questions</a>
+      </nav>
+      <a class="button small" href="#price" data-action="download">Free trial</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-text">
+        <p class="eyebrow">For Mac</p>
+        <h1>Peel a picture <span class="nowrap">into layers.</span></h1>
+        <p class="lede">PNG Peel turns a flat PNG, WebP or JPEG into a tidy SVG, with every part on its own named layer — ready to move, reshape, recolour and crop.</p>
+        <div class="actions">
+          <a class="button" href="#price" data-action="download">Try it free for 7 days</a>
+          <a class="button ghost" href="#peel">See it work</a>
+        </div>
+        <p class="fine">Then £6.99, once. No subscription. macOS 14 or later.</p>
+      </div>
+      <div class="wrap wide">
+        <figure class="window hero-window">
+          <img src="assets/shots/layers.jpg" width="1600" height="1181" alt="The PNG Peel window. A picture of a woman peeling the corner of a drawing of a jug and a plant fills the canvas; the jug is selected, and the list beside it shows six layers named Woman, Peeled corner, Plant, Jug, Checkerboard and Paper.">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Layers, pulled apart -->
+    <section class="paper" id="peel">
+      <div class="wrap peel">
+        <div class="peel-stage" aria-hidden="true">
+          <div class="peel-stack" id="stack">
+            <img class="sheet" data-layer="paper" style="--i:0" src="assets/layers/paper.png" width="880" height="880" alt="" loading="lazy">
+            <img class="sheet" data-layer="checkerboard" style="--i:1" src="assets/layers/checkerboard.png" width="880" height="880" alt="" loading="lazy">
+            <img class="sheet" data-layer="jug" style="--i:2" src="assets/layers/jug.png" width="880" height="880" alt="" loading="lazy">
+            <img class="sheet" data-layer="plant" style="--i:3" src="assets/layers/plant.png" width="880" height="880" alt="" loading="lazy">
+            <img class="sheet" data-layer="peeled-corner" style="--i:4" src="assets/layers/peeled-corner.png" width="880" height="880" alt="" loading="lazy">
+            <img class="sheet" data-layer="woman" style="--i:5" src="assets/layers/woman.png" width="880" height="880" alt="" loading="lazy">
+          </div>
+        </div>
+
+        <div class="peel-side">
+          <p class="eyebrow">What it does</p>
+          <h2>One flat picture in. <br>Named layers out.</h2>
+          <p>Open a picture and PNG Peel finds its parts, by shape and by colour, and traces each one as clean vector shapes on a layer of its own. Merge the ones that belong together, give them names, and you have a file you can really work with.</p>
+
+          <div class="peel-controls">
+            <label class="slider" for="spread">
+              <span>Flat</span>
+              <input type="range" id="spread" min="0" max="100" value="0" aria-label="Pull the layers apart">
+              <span>Peeled</span>
+            </label>
+
+            <ul class="layer-list" aria-label="The picture's layers">
+              <li><button type="button" class="layer" data-layer="woman" aria-pressed="true"><span class="eye"></span><span class="chip" style="--c:#63B6A7"></span>Woman</button></li>
+              <li><button type="button" class="layer" data-layer="peeled-corner" aria-pressed="true"><span class="eye"></span><span class="chip" style="--c:#F7B341"></span>Peeled corner</button></li>
+              <li><button type="button" class="layer" data-layer="plant" aria-pressed="true"><span class="eye"></span><span class="chip" style="--c:#039A90"></span>Plant</button></li>
+              <li><button type="button" class="layer" data-layer="jug" aria-pressed="true"><span class="eye"></span><span class="chip" style="--c:#F3674B"></span>Jug</button></li>
+              <li><button type="button" class="layer" data-layer="checkerboard" aria-pressed="true"><span class="eye"></span><span class="chip" style="--c:#D7D4D3"></span>Checkerboard</button></li>
+              <li><button type="button" class="layer" data-layer="paper" aria-pressed="true"><span class="eye"></span><span class="chip" style="--c:#FCEAD1"></span>Paper</button></li>
+            </ul>
+          </div>
+          <p class="note">This is a real export. PNG Peel split the picture into 20 parts; here they are merged into six and named. Drag the slider to pull them apart, or click a layer to hide it.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Three steps -->
+    <section class="steps-band">
+      <div class="wrap">
+        <ol class="steps">
+          <li>
+            <span class="num">1</span>
+            <h3>Open a picture</h3>
+            <p>Drop a PNG, WebP or JPEG on the window. It is split into layers straight away, and a couple of sliders set how fine the split is.</p>
+          </li>
+          <li>
+            <span class="num">2</span>
+            <h3>Tidy and edit</h3>
+            <p>Merge, rename, hide and group the layers. Move things, reshape them, change their colour, crop the picture. Every step can be undone.</p>
+          </li>
+          <li>
+            <span class="num">3</span>
+            <h3>Export the SVG</h3>
+            <p>One SVG with a named layer for every part, or each layer as an SVG of its own. Save the project to carry on another day.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- The tools -->
+    <section class="tools" id="tools">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">The tools</p>
+          <h2>Edit shapes, not pixels.</h2>
+          <p>Once a picture is in layers, each part is a shape you can pick up. These are real pictures open in the real app.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Tools">
+          <button type="button" role="tab" id="tab-layers" aria-controls="panel-layers" aria-selected="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 12.5 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg>Layers</button>
+          <button type="button" role="tab" id="tab-move" aria-controls="panel-move" aria-selected="false" tabindex="-1">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18"/><path d="m9 6 3-3 3 3M9 18l3 3 3-3M6 9l-3 3 3 3M18 9l3 3-3 3"/></svg>Move &amp; Resize</button>
+          <button type="button" role="tab" id="tab-points" aria-controls="panel-points" aria-selected="false" tabindex="-1">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C5 10 14 5 19 5"/><rect x="3" y="17" width="4" height="4" rx="1"/><rect x="17" y="3" width="4" height="4" rx="1"/><path d="M5 17V9M19 7h-8"/></svg>Reshape &amp; Points</button>
+          <button type="button" role="tab" id="tab-colour" aria-controls="panel-colour" aria-selected="false" tabindex="-1">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-.9 2-1.8 0-1.6-1.3-1.7-1.3-3 0-1 .8-1.7 1.8-1.700H17a4 4 0 0 0 4-4c0-4.2-4-7.5-9-7.500Z"/><circle cx="7.5" cy="12" r="1"/><circle cx="9.5" cy="7.8" r="1"/><circle cx="14.5" cy="7.2" r="1"/></svg>Colour</button>
+          <button type="button" role="tab" id="tab-crop" aria-controls="panel-crop" aria-selected="false" tabindex="-1">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v15h15"/><path d="M2 7h15v15"/></svg>Crop</button>
+          <button type="button" role="tab" id="tab-match" aria-controls="panel-match" aria-selected="false" tabindex="-1">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 2.4 2.2 3.2-.400.9 3.1 2.8 1.6-1.2 3 1.2 3-2.8 1.6-.900 3.1-3.2-.400L12 21l-2.4-2.2-3.2.400-.900-3.1-2.8-1.6 1.2-3-1.2-3 2.8-1.6.900-3.1 3.2.400L12 2Z"/><path d="m8.5 11.8 2.5 2.5 4.5-4.8"/></svg>Match</button>
+        </div>
+
+        <div class="panels">
+          <article class="panel is-active" role="tabpanel" id="panel-layers" aria-labelledby="tab-layers">
+            <figure class="window"><img src="assets/shots/layers.jpg" width="1600" height="1181" alt="The jug picture with the Jug layer selected and outlined, and six named layers in the list." loading="lazy"></figure>
+            <div class="panel-text">
+              <h3>Layers you can name</h3>
+              <p>Click a part of the picture to select its layer. Merge layers, separate them into pieces, split one further, or slice it in two with the knife. Pull the line work out onto a layer of its own, and group layers by colour.</p>
+              <p class="quiet">Here the jug is selected. Its layer is called Jug because somebody typed that.</p>
+            </div>
+          </article>
+
+          <article class="panel" role="tabpanel" id="panel-move" aria-labelledby="tab-move" hidden>
+            <figure class="window"><img src="assets/shots/move.jpg" width="1600" height="1181" alt="A picture of two people at a monitor showing a lighthouse. The sun on the monitor is selected with resize handles round it and has been made bigger." loading="lazy"></figure>
+            <div class="panel-text">
+              <h3>Move, resize, turn, flip</h3>
+              <p>Drag a layer to move it. Corners resize, sides stretch, the knob turns, and the arrow keys nudge. Flip it left to right or top to bottom.</p>
+              <p class="quiet">Here the sun has been picked out of the lighthouse scene and made bigger.</p>
+            </div>
+          </article>
+
+          <article class="panel" role="tabpanel" id="panel-points" aria-labelledby="tab-points" hidden>
+            <figure class="window"><img src="assets/shots/points.jpg" width="1600" height="1181" alt="The jug picture with the Points tool. The outline of the peeled corner shows its points as small squares, one picked out with its handles." loading="lazy"></figure>
+            <div class="panel-text">
+              <h3>Reshape, roughly or exactly</h3>
+              <p>Push an edge about with the Reshape brush, as if it were clay. Or switch to Points and drag the points and handles of the outline itself: double-click to add a point, Delete takes one out, and Smooth and Sharp change a corner.</p>
+              <p class="quiet">Here are the points along the peeled corner, ready to be dragged.</p>
+            </div>
+          </article>
+
+          <article class="panel" role="tabpanel" id="panel-colour" aria-labelledby="tab-colour" hidden>
+            <figure class="window"><img src="assets/shots/colour.jpg" width="1600" height="1181" alt="A picture of a woman dragging a colour slider under a mountain scene. Her shirt is selected and has been changed from mustard to the coral of the mountains." loading="lazy"></figure>
+            <div class="panel-text">
+              <h3>Change a colour, keep the shading</h3>
+              <p>Choose a new colour for a layer and its shading follows: the folds stay darker, the highlights stay lighter. The dropper picks a colour up from anywhere in the picture.</p>
+              <p class="quiet">Here her shirt has taken the coral of the mountains, with one click of the dropper.</p>
+            </div>
+          </article>
+
+          <article class="panel" role="tabpanel" id="panel-crop" aria-labelledby="tab-crop" hidden>
+            <figure class="window"><img src="assets/shots/crop.jpg" width="1600" height="1181" alt="A picture of a woman holding a frame round a sailing boat, with the Crop tool's frame drawn round the boat and the rest of the picture dimmed." loading="lazy"></figure>
+            <div class="panel-text">
+              <h3>Crop without losing anything</h3>
+              <p>Drag a frame round the part you want and the SVG is exported at that size. Nothing is thrown away: the rest of the picture is still there if you change your mind.</p>
+              <p class="quiet">Here the frame sits round the boat, 650 by 585.</p>
+            </div>
+          </article>
+
+          <article class="panel" role="tabpanel" id="panel-match" aria-labelledby="tab-match" hidden>
+            <figure class="window"><img src="assets/shots/match.jpg" width="1600" height="1181" alt="The lighthouse picture with Match every pixel ticked and the read-out saying 100% of pixels match." loading="lazy"></figure>
+            <div class="panel-text">
+              <h3>See how close it is</h3>
+              <p>PNG Peel measures its own work. A read-out says what share of the pixels match your original, and the Difference view shows where they don't. Tick Match every pixel when it has to be exact.</p>
+              <p class="quiet">Here every pixel of the lighthouse scene matches. The exact SVG is a bigger file, so the choice is yours.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Colour -->
+    <section class="paper" id="colour">
+      <div class="wrap colour">
+        <div class="colour-text">
+          <p class="eyebrow">Try it</p>
+          <h2>A new colour. <br>The shading follows.</h2>
+          <p>Pick a shirt. Each one was made in PNG Peel by giving the shirt a new colour with the Colour tool. Nothing else was touched, and nothing was repainted by hand.</p>
+          <div class="swatches" role="radiogroup" aria-label="Shirt colour">
+            <button type="button" role="radio" aria-checked="true" data-colour="mustard" data-says="Mustard, as it was drawn." style="--c:#F5AA3A"><span class="sr">Mustard</span></button>
+            <button type="button" role="radio" aria-checked="false" data-colour="coral" data-says="Coral, picked up from the mountains with the dropper." style="--c:#FD805D" tabindex="-1"><span class="sr">Coral</span></button>
+            <button type="button" role="radio" aria-checked="false" data-colour="violet" data-says="Violet, chosen from the colour panel." style="--c:#7D6BE0" tabindex="-1"><span class="sr">Violet</span></button>
+            <button type="button" role="radio" aria-checked="false" data-colour="green" data-says="Sea green, chosen from the colour panel." style="--c:#1F9D8F" tabindex="-1"><span class="sr">Sea green</span></button>
+            <button type="button" role="radio" aria-checked="false" data-colour="blue" data-says="Blue, chosen from the colour panel." style="--c:#3B6FD4" tabindex="-1"><span class="sr">Blue</span></button>
+          </div>
+          <p class="says" id="says" aria-live="polite">Mustard, as it was drawn.</p>
+        </div>
+        <div class="colour-stage">
+          <img class="is-on" data-colour="mustard" src="assets/colour/shirt-mustard.jpg" width="900" height="900" alt="A woman in a mustard shirt dragging a colour slider beneath a picture of mountains." loading="lazy">
+          <img data-colour="coral" src="assets/colour/shirt-coral.jpg" width="900" height="900" alt="" loading="lazy">
+          <img data-colour="violet" src="assets/colour/shirt-violet.jpg" width="900" height="900" alt="" loading="lazy">
+          <img data-colour="green" src="assets/colour/shirt-green.jpg" width="900" height="900" alt="" loading="lazy">
+          <img data-colour="blue" src="assets/colour/shirt-blue.jpg" width="900" height="900" alt="" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- Good to know -->
+    <section class="know">
+      <div class="wrap">
+        <ul class="cards">
+          <li>
+            <h3>It checks its own work</h3>
+            <p>A read-out tells you how closely the layers match your picture, so you never have to squint at two windows to find out.</p>
+          </li>
+          <li>
+            <h3>Nothing is thrown away</h3>
+            <p>Anything you move, reshape or recolour can be put back as it was traced. A crop hides, it doesn't delete. And every step can be undone.</p>
+          </li>
+          <li>
+            <h3>It stays on your Mac</h3>
+            <p>Your pictures are never uploaded anywhere. There is no account to make and nothing to sign in to.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Price -->
+    <section class="price" id="price">
+      <div class="wrap price-row">
+        <div class="price-text">
+          <p class="eyebrow">Price</p>
+          <h2>Try it for a week. <br>Keep it for £6.99.</h2>
+          <p>The trial is the whole app for seven days. If it earns its place, it is one payment of £6.99 and it is yours. No subscription, nothing to renew.</p>
+        </div>
+        <div class="ticket">
+          <img src="assets/icon-512.png" width="96" height="96" alt="" loading="lazy">
+          <p class="ticket-name">PNG Peel</p>
+          <p class="amount"><span>£6.99</span> once</p>
+          <ul>
+            <li>Free for 7 days first</li>
+            <li>All seven tools</li>
+            <li>As many pictures and SVGs as you like</li>
+            <li>For Apple silicon Macs, macOS 14 or later</li>
+          </ul>
+          <a class="button block" href="#price" data-action="download">Download the free trial</a>
+          <a class="button block ghost" href="#price" data-action="buy">Buy PNG Peel — £6.99</a>
+          <p class="soon" id="soon" role="status" hidden></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Questions -->
+    <section class="questions" id="questions">
+      <div class="wrap narrow">
+        <h2>Questions</h2>
+        <details>
+          <summary>What kind of picture works best?</summary>
+          <p>PNG Peel opens PNG, WebP and JPEG pictures. It is at its best with drawn artwork: illustrations, logos, icons, stickers and the like, where the picture is made of distinct parts.</p>
+        </details>
+        <details>
+          <summary>What do I get out of it?</summary>
+          <p>An SVG file with a named layer for every part of the picture. The layers show up as layers in Inkscape and as named groups in other editors. You can also export each layer as an SVG of its own.</p>
+        </details>
+        <details>
+          <summary>What happens after the 7 days?</summary>
+          <p>The trial is the whole app, with nothing held back. After seven days you will need to buy it to carry on: £6.99, once.</p>
+        </details>
+        <details>
+          <summary>Is it a subscription?</summary>
+          <p>No. One payment, and the app is yours.</p>
+        </details>
+        <details>
+          <summary>Which Macs does it run on?</summary>
+          <p>Any Mac with Apple silicon, running macOS 14 or later.</p>
+        </details>
+        <details>
+          <summary>Do my pictures leave my Mac?</summary>
+          <p>No. All the work is done on your Mac, and it works with no internet connection.</p>
+        </details>
+        <details>
+          <summary>Can I come back to a picture later?</summary>
+          <p>Yes. Save your work as a PNG Peel project and everything is kept: the layers, their names, and every change you made.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-row">
+      <a class="brand" href="#top" aria-label="Back to the top">
+        <img src="assets/onion.svg" alt="" width="28" height="28">
+        <span>PNG Peel</span>
+      </a>
+      <p>© 2026 PNG Peel. Made for the Mac.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
