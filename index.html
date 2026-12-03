@@ -31,6 +31,7 @@
         <a href="#peel">Layers</a>
         <a href="#tools">Tools</a>
         <a href="#colour">Colour</a>
+        <a href="#batch">Batch</a>
         <a href="#price">Price</a>
         <a href="#questions">Questions</a>
       </nav>
@@ -116,7 +117,7 @@
           <li>
             <span class="num">3</span>
             <h3>Export the SVG</h3>
-            <p>One SVG with a named layer for every part, or each layer as an SVG of its own. Save the project to carry on another day.</p>
+            <p>One SVG with a named layer for every part, each layer as an SVG of its own, or an animation kit. Do a whole folder at once with Batch Export.</p>
           </li>
         </ol>
       </div>
@@ -230,6 +231,65 @@
       </div>
     </section>
 
+    <!-- Palettes -->
+    <section class="palettes" id="palettes">
+      <div class="wrap">
+        <div class="section-head palette-text">
+          <p class="eyebrow">Palettes</p>
+          <h2>Recolour one picture. <br>Then all the rest.</h2>
+          <p>Change a few colours in one picture and save the changes as a palette. Put it on another picture with one click, or on a whole folder in Batch Export. Colours close to the ones you changed follow along, shading and all. Colours you left alone stay as they are.</p>
+        </div>
+        <div class="toggle" role="radiogroup" aria-label="Which colours">
+          <button type="button" role="radio" aria-checked="true" data-look="drawn">As drawn</button>
+          <button type="button" role="radio" aria-checked="false" data-look="dusk" tabindex="-1">Dusk palette</button>
+        </div>
+        <div class="palette-row" id="palette-row" data-look="drawn">
+          <figure style="--r:1"><img src="assets/palette/jug-drawn.jpg" width="700" height="700" alt="A woman peeling back the corner of a picture of a jug with a sprig in it." loading="lazy"><img class="dusk" src="assets/palette/jug-dusk.jpg" width="700" height="700" alt="" loading="lazy"></figure>
+          <figure style="--r:1"><img src="assets/palette/mountains-drawn.jpg" width="700" height="700" alt="A woman dragging a colour slider under a picture of mountains." loading="lazy"><img class="dusk" src="assets/palette/mountains-dusk.jpg" width="700" height="700" alt="" loading="lazy"></figure>
+          <figure style="--r:1"><img src="assets/palette/sailing-drawn.jpg" width="700" height="700" alt="A woman holding a frame round a sailing boat on a teal sea." loading="lazy"><img class="dusk" src="assets/palette/sailing-dusk.jpg" width="700" height="700" alt="" loading="lazy"></figure>
+          <figure style="--r:1.5"><img src="assets/palette/lighthouse-drawn.jpg" width="700" height="467" alt="Two people at a big monitor showing a lighthouse on a cliff." loading="lazy"><img class="dusk" src="assets/palette/lighthouse-dusk.jpg" width="700" height="467" alt="" loading="lazy"></figure>
+        </div>
+        <p class="note" id="palette-says" aria-live="polite">As drawn. Dusk is four colour changes made on the lighthouse picture, then put on all four pictures in one batch.</p>
+      </div>
+    </section>
+
+    <!-- Batch Export and animation kits -->
+    <section class="paper" id="batch">
+      <div class="wrap">
+        <div class="batch">
+          <div class="batch-text">
+            <p class="eyebrow">Batch Export</p>
+            <h2>A whole folder <br>while you make tea.</h2>
+            <p>Choose a folder of pictures, or several, and tick what you want of each one: the SVG with its layers named, a folder with one SVG per layer, an animation kit, or a project to touch up later. Add a palette if you like, and the files take its name.</p>
+            <p class="note">Each picture is split with the settings of the main window, and the list says how many layers it got and how closely they match.</p>
+          </div>
+          <figure class="window batch-window"><img src="assets/shots/batch.jpg" width="1000" height="1000" alt="The Batch Export window. Four pictures are done: the jug, lighthouse, mountains and sailing boat, each with its layer count and a match between 96.1% and 98.2%." loading="lazy"></figure>
+        </div>
+
+        <div class="kit" id="kit">
+          <div class="kit-text">
+            <p class="eyebrow">Animation kits</p>
+            <h3>Every part cut out, ready to move</h3>
+            <p>An animation kit is a folder with each layer as an SVG of its own and one JSON file that says where each part sits and where it turns. PNG Peel puts each pivot at the part’s base; with the Move tool you can drag it anywhere.</p>
+            <p>Here is the sailing boat as a kit. Its pivots were dragged to where each part would turn, and each part here turns on the pivot from its file.</p>
+<pre class="json" aria-label="Part of the kit's JSON file"><code>{
+  "name": "Sail",
+  "file": "parts/12-sail.svg",
+  "x": 68, "y": 3,
+  "width": 242, "height": 324,
+  "pivot": { "x": 312, "y": 320 }
+}</code></pre>
+          </div>
+          <ul class="kit-parts">
+            <li data-part="sail" style="--x:68;--y:3;--w:242;--h:324;--px:312;--py:320"><div class="part"><img src="assets/kit/sail.png" width="484" height="648" alt="" loading="lazy"><i class="pivot" aria-hidden="true"></i></div><span>Sail</span></li>
+            <li data-part="jib" style="--x:305;--y:71;--w:135;--h:256;--px:312;--py:320"><div class="part"><img src="assets/kit/jib.png" width="270" height="512" alt="" loading="lazy"><i class="pivot" aria-hidden="true"></i></div><span>Jib</span></li>
+            <li data-part="hull" style="--x:26;--y:0;--w:438;--h:409;--px:260;--py:404"><div class="part"><img src="assets/kit/hull.png" width="876" height="818" alt="" loading="lazy"><i class="pivot" aria-hidden="true"></i></div><span>Hull</span></li>
+            <li data-part="waves" style="--x:10;--y:378;--w:480;--h:47;--px:250;--py:452"><div class="part"><img src="assets/kit/waves.png" width="960" height="94" alt="" loading="lazy"><i class="pivot" aria-hidden="true"></i></div><span>Waves</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <!-- Good to know -->
     <section class="know">
       <div class="wrap">
@@ -286,6 +346,10 @@
         <details>
           <summary>What do I get out of it?</summary>
           <p>An SVG file with a named layer for every part of the picture. The layers show up as layers in Inkscape and as named groups in other editors. You can also export each layer as an SVG of its own.</p>
+        </details>
+        <details>
+          <summary>Can it do a whole folder of pictures?</summary>
+          <p>Yes. Batch Export splits every picture in the folders you choose and saves what you ticked for each one: the SVG, its layers, an animation kit or a project. It can put a palette on them all on the way.</p>
         </details>
         <details>
           <summary>What happens after the 7 days?</summary>

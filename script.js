@@ -145,6 +145,44 @@ if (pictures.length && "IntersectionObserver" in window) {
   near.observe(pictures[0].parentElement);
 }
 
+// ---- the palette, on and off ----------------------------------------------------------------
+const looks = [...document.querySelectorAll('.toggle [role="radio"]')];
+const paletteRow = document.getElementById("palette-row");
+const paletteSays = document.getElementById("palette-says");
+const sayLook = {
+  drawn: "As drawn. Dusk is four colour changes made on the lighthouse picture, then put on all four pictures in one batch.",
+  dusk: "The Dusk palette, made on the lighthouse picture and put on all four in one batch. Nothing was repainted by hand.",
+};
+const look = (button, andFocus) => {
+  looks.forEach((other) => {
+    const on = other === button;
+    other.setAttribute("aria-checked", String(on));
+    other.tabIndex = on ? 0 : -1;
+  });
+  if (paletteRow) paletteRow.dataset.look = button.dataset.look;
+  if (paletteSays) paletteSays.textContent = sayLook[button.dataset.look] || "";
+  if (andFocus) button.focus();
+};
+looks.forEach((button, i) => {
+  button.addEventListener("click", () => look(button, false));
+  button.addEventListener("keydown", (e) => {
+    const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+    if (!step) return;
+    e.preventDefault();
+    look(looks[(i + step + looks.length) % looks.length], true);
+  });
+});
+// Fetch the Dusk pictures before they are needed, so the change is instant.
+if (paletteRow && "IntersectionObserver" in window) {
+  const near = new IntersectionObserver((seen) => {
+    if (seen.some((s) => s.isIntersecting)) {
+      near.disconnect();
+      paletteRow.querySelectorAll("img").forEach((p) => { p.loading = "eager"; });
+    }
+  }, { rootMargin: "600px" });
+  near.observe(paletteRow);
+}
+
 // ---- things that drift in as you reach them ----------------------------------------------
 if (!still && "IntersectionObserver" in window) {
   const drift = new IntersectionObserver((seen) => {
@@ -155,7 +193,7 @@ if (!still && "IntersectionObserver" in window) {
       }
     });
   }, { threshold: 0.12 });
-  document.querySelectorAll(".hero-window, .peel-stage, .peel-side, .steps li, .section-head, .panels, .colour-text, .colour-stage, .cards li, .price-text, .ticket")
+  document.querySelectorAll(".hero-window, .peel-stage, .peel-side, .steps li, .section-head, .panels, .colour-text, .colour-stage, .palette-row, .batch-text, .batch-window, .kit-text, .kit-parts, .cards li, .price-text, .ticket")
     .forEach((el) => {
       el.classList.add("reveal");
       drift.observe(el);
