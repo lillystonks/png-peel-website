@@ -111,7 +111,7 @@ tabs.forEach((tab, i) => {
   });
 });
 
-// ---- the shirt --------------------------------------------------------------------------
+// ---- the mountains, recoloured-----------------------------------------------------------------------
 const swatches = [...document.querySelectorAll('.swatches [role="radio"]')];
 const pictures = [...document.querySelectorAll(".colour-stage img")];
 const says = document.getElementById("says");
