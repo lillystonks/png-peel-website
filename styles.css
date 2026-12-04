@@ -149,8 +149,8 @@ a { color: inherit; }
   position: absolute; inset: 0;
   transform-style: preserve-3d;
   transform:
-    translateY(calc(var(--p) * 15%))
-    scale(calc(1 - var(--p) * 0.3))
+    translateY(calc(var(--p) * 24%))
+    scale(calc(1 - var(--p) * 0.42))
     rotateX(calc(var(--p) * 54deg))
     rotateZ(calc(var(--p) * -32deg));
   will-change: transform;
