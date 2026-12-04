@@ -118,7 +118,50 @@ a { color: inherit; }
 .hero .lede { font-size: clamp(1.1rem, 2.1vw, 1.35rem); color: var(--ink-soft); max-width: 44ch; margin: 22px auto 0; line-height: 1.5; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 34px; }
 .fine { margin-top: 18px; color: var(--ink-soft); font-size: 0.95rem; }
-.hero .hero-window { margin-top: clamp(40px, 6vw, 72px); }
+
+/* The hero: the Mac app on a laptop, the iPad app in front of it, both drawn to the same
+   scale from their real sizes in millimetres, on a stage 497.9 mm wide and 227.2 mm tall:
+   a 14-inch MacBook Pro (312.6 mm wide, lid 221.2 mm, screen 302.5 x 196.4 mm, base 6 mm)
+   and a 13-inch iPad Pro in landscape (281.6 x 215.5 mm, screen 264.8 x 198.6 mm), shown
+   at 80% of its size (her choice), overlapping the laptop by 40 mm. */
+.devices { position: relative; margin: clamp(40px, 6vw, 72px) 0 0; aspect-ratio: 497.9 / 227.2; }
+.devices img { display: block; width: 100%; height: 100%; }
+.laptop { position: absolute; right: 0; bottom: 0; width: calc(312.6 / 497.9 * 100%); height: 100%; }
+.laptop-lid {
+  position: absolute; left: 0; right: 0; top: 0; height: calc(221.2 / 227.2 * 100%);
+  background: #0b0c12; border-radius: 3.4% 3.4% 0.6% 0.6% / 4.8% 4.8% 0.8% 0.8%;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12), 0 40px 90px -30px rgba(0, 0, 0, 0.75);
+}
+/* The screen, 1800 x 1169 points: PNG Peel full screen, which macOS puts below the
+   39-point strip the camera notch sits in (black, like the notch). */
+.laptop-screen {
+  position: absolute; left: calc(5.05 / 312.6 * 100%); width: calc(302.5 / 312.6 * 100%);
+  top: calc(7 / 221.2 * 100%); height: calc(196.4 / 221.2 * 100%);
+  border-radius: 1.4% / 2.1%; overflow: hidden; background: #000;
+}
+.laptop-screen img {
+  position: absolute; left: 0; bottom: 0; width: 100%; height: calc(1130 / 1169 * 100%);
+}
+.laptop-base {
+  position: absolute; left: 0; right: 0; bottom: 0; height: calc(6 / 227.2 * 100%);
+  background: linear-gradient(#4a4c58, #23242e 70%, #15161d);
+  border-radius: 1px 1px 40% 40% / 1px 1px 100% 100%;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 26px 50px -18px rgba(0, 0, 0, 0.8);
+}
+.laptop-base::before {
+  content: ""; position: absolute; left: 50%; top: 0; width: 14%; height: 45%; transform: translateX(-50%);
+  background: #15161d; border-radius: 0 0 8px 8px;
+}
+.tablet {
+  position: absolute; left: 0; bottom: 0; width: calc(225.3 / 497.9 * 100%); height: calc(172.4 / 227.2 * 100%);
+  background: #0b0c12; border-radius: 6.4% / 8.4%;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16), 0 40px 80px -24px rgba(0, 0, 0, 0.85), 0 14px 30px -12px rgba(0, 0, 0, 0.6);
+}
+.tablet img {
+  position: absolute; left: calc(8.4 / 281.6 * 100%); width: calc(264.8 / 281.6 * 100%);
+  top: calc(8.45 / 215.5 * 100%); height: calc(198.6 / 215.5 * 100%);
+  border-radius: 3.4% / 4.5%;
+}
 
 /* A picture of the app's window. */
 .window {
