@@ -21,6 +21,17 @@
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" as="image" href="assets/shots/layers.jpg">
+  <!-- langs:head -->
+  <link rel="alternate" hreflang="en-GB" href="https://pngpeel.com/">
+  <link rel="alternate" hreflang="fr" href="https://pngpeel.com/fr/">
+  <link rel="alternate" hreflang="de" href="https://pngpeel.com/de/">
+  <link rel="alternate" hreflang="es" href="https://pngpeel.com/es/">
+  <link rel="alternate" hreflang="it" href="https://pngpeel.com/it/">
+  <link rel="alternate" hreflang="pt-BR" href="https://pngpeel.com/pt-br/">
+  <link rel="alternate" hreflang="nl" href="https://pngpeel.com/nl/">
+  <link rel="alternate" hreflang="ja" href="https://pngpeel.com/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://pngpeel.com/">
+  <!-- /langs:head -->
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -40,6 +51,7 @@
         <a href="#price">Price</a>
         <a href="#questions">Questions</a>
       </nav>
+      <!-- langs:menu --><details class="langs"><summary aria-label="Language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>EN</span></summary><div class="langs-list"><a href="/" hreflang="en-GB" lang="en-GB" aria-current="true">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a></div></details><script>(function(){var d=document.currentScript.previousElementSibling;document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus()}})})();</script><!-- /langs:menu -->
       <a class="button small" href="#price" data-action="download">Free trial</a>
     </div>
   </header>
@@ -252,7 +264,7 @@
           <figure style="--r:1"><img src="assets/palette/sailing-drawn.jpg" width="700" height="700" alt="A woman holding a frame round a sailing boat on a teal sea." loading="lazy"><img class="dusk" src="assets/palette/sailing-dusk.jpg" width="700" height="700" alt="" loading="lazy"></figure>
           <figure style="--r:1.5"><img src="assets/palette/lighthouse-drawn.jpg" width="700" height="467" alt="Two people at a big monitor showing a lighthouse on a cliff." loading="lazy"><img class="dusk" src="assets/palette/lighthouse-dusk.jpg" width="700" height="467" alt="" loading="lazy"></figure>
         </div>
-        <p class="note" id="palette-says" aria-live="polite">As drawn. Dusk is four colour changes made on the lighthouse picture, then put on all four pictures in one batch.</p>
+        <p class="note" id="palette-says" aria-live="polite" data-drawn="As drawn. Dusk is four colour changes made on the lighthouse picture, then put on all four pictures in one batch." data-dusk="The Dusk palette, made on the lighthouse picture and put on all four in one batch. Nothing was repainted by hand.">As drawn. Dusk is four colour changes made on the lighthouse picture, then put on all four pictures in one batch.</p>
       </div>
     </section>
 
@@ -334,7 +346,7 @@
           </ul>
           <a class="button block" href="#price" data-action="download">Download the free trial</a>
           <a class="button block ghost" href="#price" data-action="buy">Buy PNG Peel — £6.99</a>
-          <p class="soon" id="soon" role="status" hidden></p>
+          <p class="soon" id="soon" role="status" data-buy="The shop isn’t open yet. PNG Peel will be on sale here soon." data-download="The download isn’t up yet. It will be here soon." hidden></p>
         </div>
       </div>
     </section>
@@ -392,8 +404,10 @@
       </nav>
       <p>© 2026 PNG Peel. Made for the Mac.</p>
     </div>
+  <!-- langs:foot --><div class="wrap foot-langs"><nav aria-label="Languages"><a href="/" hreflang="en-GB" lang="en-GB" aria-current="true">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a></nav></div><!-- /langs:foot -->
   </footer>
 
   <script src="script.js" defer></script>
+<!-- langs:hint --><script>(function(){var W={"fr": ["fr", "Cette page existe aussi en Français.", "Afficher", "Fermer"], "de": ["de", "Diese Seite gibt es auch auf Deutsch.", "Anzeigen", "Schließen"], "es": ["es", "Esta página también está en Español.", "Ver", "Cerrar"], "it": ["it", "Questa pagina è anche in Italiano.", "Mostra", "Chiudi"], "pt": ["pt-br", "Esta página também está em Português.", "Ver", "Fechar"], "nl": ["nl", "Deze pagina is er ook in het Nederlands.", "Bekijk", "Sluit"], "ja": ["ja", "このページは日本語でもご覧いただけます。", "表示する", "閉じる"]},P="";try{if(localStorage.getItem("lang-hint"))return}catch(e){}var L=navigator.languages||[navigator.language||""];for(var i=0;i<L.length;i++){var c=(L[i]||"").toLowerCase().split("-")[0];if(c==="en")return;var w=W[c];if(w){var b=document.createElement("div");b.className="lang-hint";b.lang=c;var t=document.createElement("span");t.textContent=w[1];var a=document.createElement("a");a.href="/"+w[0]+"/"+P;a.textContent=w[2];var x=document.createElement("button");x.type="button";x.setAttribute("aria-label",w[3]);x.textContent="\u00d7";x.onclick=function(){b.remove();try{localStorage.setItem("lang-hint","1")}catch(e){}};b.append(t,a,x);document.body.prepend(b);return}}})();</script><!-- /langs:hint -->
 </body>
 </html>

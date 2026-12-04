@@ -19,9 +19,8 @@ document.querySelectorAll("[data-action]").forEach((link) => {
   link.addEventListener("click", () => {
     if (!soon) return;
     soon.hidden = false;
-    soon.textContent = link.dataset.action === "buy"
-      ? "The shop isn’t open yet. PNG Peel will be on sale here soon."
-      : "The download isn’t up yet. It will be here soon.";
+    // The words are on the page (data-buy, data-download), so each language has its own.
+    soon.textContent = soon.dataset[link.dataset.action === "buy" ? "buy" : "download"];
   });
 });
 
@@ -149,10 +148,8 @@ if (pictures.length && "IntersectionObserver" in window) {
 const looks = [...document.querySelectorAll('.toggle [role="radio"]')];
 const paletteRow = document.getElementById("palette-row");
 const paletteSays = document.getElementById("palette-says");
-const sayLook = {
-  drawn: "As drawn. Dusk is four colour changes made on the lighthouse picture, then put on all four pictures in one batch.",
-  dusk: "The Dusk palette, made on the lighthouse picture and put on all four in one batch. Nothing was repainted by hand.",
-};
+// The words are on the page (data-drawn, data-dusk), so each language has its own.
+const sayLook = paletteSays ? paletteSays.dataset : {};
 const look = (button, andFocus) => {
   looks.forEach((other) => {
     const on = other === button;

@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PNG Peel — 1枚の画像をSVGレイヤーに</title>
+  <meta name="description" content="PNG Peelは、平らなPNG・WebP・JPEGを、パーツごとに名前付きレイヤーに分けたSVGに変えるMacアプリです。分けたパーツは移動、変形、色の変更、切り取りができます。7日間無料、その後は1回の支払いだけ。">
+  <meta name="theme-color" content="#171823">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PNG Peel — 1枚の画像をSVGレイヤーに">
+  <meta property="og:description" content="平らな画像を名前付きのSVGレイヤーに分けるMacアプリ。移動、変形、色の変更、切り取りができます。7日間無料、その後は1回の支払いだけ。">
+  <meta property="og:url" content="https://pngpeel.com/ja/">
+  <meta property="og:site_name" content="PNG Peel">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://pngpeel.com/assets/og-logo.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PNG Peelのロゴ。層になった銅色の玉ねぎと、「PNG Peel. Peel a picture into SVG layers.」の文字。">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://pngpeel.com/assets/og-logo.jpg">
+  <link rel="canonical" href="https://pngpeel.com/ja/">
+  <link rel="icon" type="image/png" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="preload" as="image" href="../assets/shots/layers.jpg">
+  <!-- langs:head -->
+  <link rel="alternate" hreflang="en-GB" href="https://pngpeel.com/">
+  <link rel="alternate" hreflang="fr" href="https://pngpeel.com/fr/">
+  <link rel="alternate" hreflang="de" href="https://pngpeel.com/de/">
+  <link rel="alternate" hreflang="es" href="https://pngpeel.com/es/">
+  <link rel="alternate" hreflang="it" href="https://pngpeel.com/it/">
+  <link rel="alternate" hreflang="pt-BR" href="https://pngpeel.com/pt-br/">
+  <link rel="alternate" hreflang="nl" href="https://pngpeel.com/nl/">
+  <link rel="alternate" hreflang="ja" href="https://pngpeel.com/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://pngpeel.com/">
+  <!-- /langs:head -->
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+
+  <header class="top" id="top">
+    <div class="wrap top-row">
+      <a class="brand" href="#top" aria-label="PNG Peel、ページの先頭へ">
+        <img src="../assets/onion.svg" alt="" width="34" height="34">
+        <span>PNG Peel</span>
+      </a>
+      <nav class="top-nav" aria-label="セクション">
+        <a href="#peel">レイヤー</a>
+        <a href="#tools">ツール</a>
+        <a href="#colour">色</a>
+        <a href="#batch">一括</a>
+        <a href="#price">価格</a>
+        <a href="#questions">よくある質問</a>
+      </nav>
+      <!-- langs:menu --><details class="langs"><summary aria-label="言語"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>JA</span></summary><div class="langs-list"><a href="/" hreflang="en-GB" lang="en-GB">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a><a href="/ja/" hreflang="ja" lang="ja" aria-current="true">日本語</a></div></details><script>(function(){var d=document.currentScript.previousElementSibling;document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.open){d.open=false;d.querySelector("summary").focus()}})})();</script><!-- /langs:menu -->
+      <a class="button small" href="#price" data-action="download">無料で試す</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-text">
+        <p class="eyebrow">Mac用</p>
+        <h1>1枚の絵を、<span class="nowrap">レイヤーに。</span></h1>
+        <p class="lede">PNG Peelは、平らなPNG・WebP・JPEGを整ったSVGに変えます。パーツはそれぞれ名前付きのレイヤーに分かれ、すぐに移動、変形、色の変更、切り取りができます。</p>
+        <div class="actions">
+          <a class="button" href="#price" data-action="download">7日間無料で試す</a>
+          <a class="button ghost" href="#peel">動きを見る</a>
+        </div>
+        <p class="fine">その後は1回の支払いだけ。サブスクリプションなし。macOS 14以降。</p>
+      </div>
+      <div class="wrap wide">
+        <figure class="window hero-window">
+          <img src="../assets/shots/layers.jpg" width="1600" height="1181" alt="PNG Peelのウインドウ。女性が水差しと植物の絵の角をめくっている画像がキャンバスいっぱいに表示され、水差しが選択されています。横のリストにはWoman、Peeled corner、Plant、Jug、Checkerboard、Paperという6つのレイヤーが並んでいます。(英語版の画面)">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Layers, pulled apart -->
+    <section class="paper" id="peel">
+      <div class="wrap peel">
+        <div class="peel-stage" aria-hidden="true">
+          <div class="peel-stack" id="stack">
+            <img class="sheet" data-layer="background" style="--i:0" src="../assets/layers/background.png" width="880" height="880" alt="" loading="lazy">
+            <img class="sheet" data-layer="skin" style="--i:3" src="../assets/layers/skin.png" width="880" height="880" alt="" loading="lazy">
+            <img class="sheet" data-layer="outer-layer" style="--i:6" src="../assets/layers/outer-layer.png" width="880" height="880" alt="" loading="lazy">
+            <img class="sheet" data-layer="inner-layer" style="--i:9" src="../assets/layers/inner-layer.png" width="880" height="880" alt="" loading="lazy">
+            <img class="sheet" data-layer="heart" style="--i:12" src="../assets/layers/heart.png" width="880" height="880" alt="" loading="lazy">
+          </div>
+        </div>
+
+        <div class="peel-side">
+          <p class="eyebrow">できること</p>
+          <h2>平らな絵を1枚入れると、<br>名前付きのレイヤーが出てきます。</h2>
+          <p>画像を開くと、PNG Peelが形と色からパーツを見つけ、それぞれをきれいなベクター図形としてトレースし、専用のレイヤーに置きます。まとまるべきものを結合して名前を付ければ、本当に使えるファイルのできあがりです。</p>
+
+          <div class="peel-controls">
+            <label class="slider" for="spread">
+              <span>平ら</span>
+              <input type="range" id="spread" min="0" max="100" value="0" aria-label="レイヤーを引き離す">
+              <span>めくった</span>
+            </label>
+
+            <ul class="layer-list" aria-label="画像のレイヤー">
+              <li><button type="button" class="layer" data-layer="heart" aria-pressed="true"><span class="eye"></span><span class="chip" style="--c:#FFE3B6"></span>芯</button></li>
+              <li><button type="button" class="layer" data-layer="inner-layer" aria-pressed="true"><span class="eye"></span><span class="chip" style="--c:#FFB778"></span>内側の層</button></li>
+              <li><button type="button" class="layer" data-layer="outer-layer" aria-pressed="true"><span class="eye"></span><span class="chip" style="--c:#F68B47"></span>外側の層</button></li>
+              <li><button type="button" class="layer" data-layer="skin" aria-pressed="true"><span class="eye"></span><span class="chip" style="--c:#D96428"></span>皮</button></li>
+              <li><button type="button" class="layer" data-layer="background" aria-pressed="true"><span class="eye"></span><span class="chip" style="--c:#171823"></span>背景</button></li>
+            </ul>
+          </div>
+          <p class="note">これはPNG Peelのロゴを実際に書き出したものです。5つのパーツはPNG Peelが自分で見つけ、ここでは名前を付けてあります。スライダーをドラッグして引き離したり、レイヤーをクリックして隠したりしてみてください。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Three steps -->
+    <section class="steps-band">
+      <div class="wrap">
+        <ol class="steps">
+          <li>
+            <span class="num">1</span>
+            <h3>画像を開く</h3>
+            <p>PNG・WebP・JPEGをウインドウにドロップするだけ。すぐにレイヤーに分割され、いくつかのスライダーで分割の細かさを決められます。</p>
+          </li>
+          <li>
+            <span class="num">2</span>
+            <h3>整えて編集</h3>
+            <p>レイヤーを結合、名前変更、非表示、グループ化。ものを動かし、変形し、色を変え、画像を切り取れます。どの操作も取り消せます。</p>
+          </li>
+          <li>
+            <span class="num">3</span>
+            <h3>SVGを書き出す</h3>
+            <p>パーツごとに名前付きレイヤーが入った1つのSVG、レイヤーごとのSVG、またはアニメーションキット。一括書き出しならフォルダごとまとめて処理できます。</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- The tools -->
+    <section class="tools" id="tools">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">ツール</p>
+          <h2>ピクセルではなく、形を編集。</h2>
+          <p>画像がレイヤーに分かれれば、どのパーツも手に取れる図形です。ここにあるのは、実際のアプリで開いた実際の画像です。</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="ツール">
+          <button type="button" role="tab" id="tab-layers" aria-controls="panel-layers" aria-selected="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 12.5 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg>レイヤー</button>
+          <button type="button" role="tab" id="tab-move" aria-controls="panel-move" aria-selected="false" tabindex="-1">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18"/><path d="m9 6 3-3 3 3M9 18l3 3 3-3M6 9l-3 3 3 3M18 9l3 3-3 3"/></svg>移動 &amp; サイズ変更</button>
+          <button type="button" role="tab" id="tab-points" aria-controls="panel-points" aria-selected="false" tabindex="-1">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C5 10 14 5 19 5"/><rect x="3" y="17" width="4" height="4" rx="1"/><rect x="17" y="3" width="4" height="4" rx="1"/><path d="M5 17V9M19 7h-8"/></svg>変形 &amp; ポイント</button>
+          <button type="button" role="tab" id="tab-colour" aria-controls="panel-colour" aria-selected="false" tabindex="-1">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-.9 2-1.8 0-1.6-1.3-1.7-1.3-3 0-1 .8-1.7 1.8-1.700H17a4 4 0 0 0 4-4c0-4.2-4-7.5-9-7.500Z"/><circle cx="7.5" cy="12" r="1"/><circle cx="9.5" cy="7.8" r="1"/><circle cx="14.5" cy="7.2" r="1"/></svg>色</button>
+          <button type="button" role="tab" id="tab-crop" aria-controls="panel-crop" aria-selected="false" tabindex="-1">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v15h15"/><path d="M2 7h15v15"/></svg>切り取り</button>
+          <button type="button" role="tab" id="tab-match" aria-controls="panel-match" aria-selected="false" tabindex="-1">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 2.4 2.2 3.2-.400.9 3.1 2.8 1.6-1.2 3 1.2 3-2.8 1.6-.900 3.1-3.2-.400L12 21l-2.4-2.2-3.2.400-.900-3.1-2.8-1.6 1.2-3-1.2-3 2.8-1.6.900-3.1 3.2.400L12 2Z"/><path d="m8.5 11.8 2.5 2.5 4.5-4.8"/></svg>一致</button>
+        </div>
+
+        <div class="panels">
+          <article class="panel is-active" role="tabpanel" id="panel-layers" aria-labelledby="tab-layers">
+            <figure class="window"><img src="../assets/shots/layers-boat.jpg" width="1600" height="1181" alt="帆船の画像。Sailレイヤーが選択されて輪郭が表示され、リストにはFace、Waves、Lips、Jib、Sail、Skinという名前付きレイヤーが並んでいます。(英語版の画面)" loading="lazy"></figure>
+            <div class="panel-text">
+              <h3>名前を付けられるレイヤー</h3>
+              <p>画像のパーツをクリックすると、そのレイヤーが選択されます。レイヤーを結合したり、ピースに分離したり、さらに分割したり、ナイフで2つに切ったり。線画を専用のレイヤーに抜き出したり、色でグループ化したりもできます。</p>
+              <p class="quiet">ここでは帆が選択されています。レイヤー名がSailなのは、誰かがそう入力したからです。</p>
+            </div>
+          </article>
+
+          <article class="panel" role="tabpanel" id="panel-move" aria-labelledby="tab-move" hidden>
+            <figure class="window"><img src="../assets/shots/move.jpg" width="1600" height="1181" alt="灯台が映ったモニターの前にいる2人の画像。モニターの太陽が選択され、周りにサイズ変更用のハンドルが表示されていて、大きくしてあります。(英語版の画面)" loading="lazy"></figure>
+            <div class="panel-text">
+              <h3>移動、サイズ変更、回転、反転</h3>
+              <p>レイヤーはドラッグで移動。角でサイズ変更、辺で伸縮、つまみで回転、矢印キーで少しずつ移動できます。左右反転や上下反転もできます。</p>
+              <p class="quiet">ここでは灯台の場面から太陽を取り出して、大きくしています。</p>
+            </div>
+          </article>
+
+          <article class="panel" role="tabpanel" id="panel-points" aria-labelledby="tab-points" hidden>
+            <figure class="window"><img src="../assets/shots/points.jpg" width="1600" height="1181" alt="塔の周りで切り取った灯台の画像と、ポイントツール。塔の輪郭にポイントが小さな四角で表示され、そのうち1つがハンドル付きで選択されています。(英語版の画面)" loading="lazy"></figure>
+            <div class="panel-text">
+              <h3>大まかにも、正確にも変形</h3>
+              <p>変形ブラシで縁を粘土のように押して形を変えられます。ポイントに切り替えれば、輪郭そのもののポイントとハンドルをドラッグできます。ダブルクリックでポイントを追加、削除で取り除き、なめらかと角で角の形を変えます。</p>
+              <p class="quiet">灯台の塔の周りのポイント。近くで切り取ってあり、1つが選択されてハンドルが見えています。</p>
+            </div>
+          </article>
+
+          <article class="panel" role="tabpanel" id="panel-colour" aria-labelledby="tab-colour" hidden>
+            <figure class="window"><img src="../assets/shots/colour.jpg" width="1600" height="1181" alt="2つの山並みの画像。左の山並みの青灰色の5つのレイヤーが選択され、右の山並みのコーラル色に変わっています。それぞれが自分の明るさ、暗さを保っています。(英語版の画面)" loading="lazy"></figure>
+            <div class="panel-text">
+              <h3>色を変えても、陰影はそのまま</h3>
+              <p>レイヤーに新しい色を選ぶと、陰影もついてきます。ひだは暗いまま、ハイライトは明るいまま。同じ色の濃淡のレイヤーをいくつか選べば、それぞれのトーンを保ったまま一緒に変わります。スポイトで画像のどこからでも色を拾えます。</p>
+              <p class="quiet">ここでは、スポイトを1回クリックしただけで、青い山がもう一方のコーラル色になりました。</p>
+            </div>
+          </article>
+
+          <article class="panel" role="tabpanel" id="panel-crop" aria-labelledby="tab-crop" hidden>
+            <figure class="window"><img src="../assets/shots/crop.jpg" width="1600" height="1181" alt="帆船の周りに額縁を持つ女性の画像。切り取りツールの枠が船の周りに引かれ、残りの部分は暗く表示されています。(英語版の画面)" loading="lazy"></figure>
+            <div class="panel-text">
+              <h3>何も失わずに切り取り</h3>
+              <p>残したい部分を枠で囲めば、SVGはそのサイズで書き出されます。何も捨てられないので、気が変わっても画像の残りはそのまま残っています。</p>
+              <p class="quiet">ここでは枠が船を囲んでいます。650×585です。</p>
+            </div>
+          </article>
+
+          <article class="panel" role="tabpanel" id="panel-match" aria-labelledby="tab-match" hidden>
+            <figure class="window"><img src="../assets/shots/match.jpg" width="1600" height="1181" alt="灯台の画像。「すべてのピクセルを一致」にチェックが入り、ピクセルの100%が一致と表示されています。(英語版の画面)" loading="lazy"></figure>
+            <div class="panel-text">
+              <h3>どれだけ近いかがわかる</h3>
+              <p>PNG Peelは自分の仕事を測ります。元の画像とピクセルがどれだけ一致しているかが表示され、差分ビューで一致しない場所がわかります。正確さが必要なときは「すべてのピクセルを一致」にチェックを入れてください。</p>
+              <p class="quiet">ここでは灯台の場面のすべてのピクセルが一致しています。正確なSVGはファイルが大きくなるので、どちらにするかはあなた次第です。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Colour -->
+    <section class="paper" id="colour">
+      <div class="wrap colour">
+        <div class="colour-text">
+          <p class="eyebrow">試してみる</p>
+          <h2>新しい色に。<br>陰影もついてきます。</h2>
+          <p>左の山の色を選んでみてください。山は5つのレイヤーでできていて、淡い上の斜面から暗い森まであります。どの色も、PNG Peelで5つを選んで新しい色を1つ選んだだけ。各レイヤーはその色の中で自分の濃さを保ち、手で塗り直したところはありません。</p>
+          <div class="swatches" role="radiogroup" aria-label="山の色">
+            <button type="button" role="radio" aria-checked="true" data-colour="drawn" data-says="描かれたままの青灰色。" style="--c:#628696"><span class="sr">青灰色</span></button>
+            <button type="button" role="radio" aria-checked="false" data-colour="coral" data-says="コーラル。右の山からスポイトで拾いました。" style="--c:#FD805D" tabindex="-1"><span class="sr">コーラル</span></button>
+            <button type="button" role="radio" aria-checked="false" data-colour="violet" data-says="バイオレット。カラーパネルで選びました。" style="--c:#8A72CF" tabindex="-1"><span class="sr">バイオレット</span></button>
+            <button type="button" role="radio" aria-checked="false" data-colour="green" data-says="シーグリーン。カラーパネルで選びました。" style="--c:#3F9A7F" tabindex="-1"><span class="sr">シーグリーン</span></button>
+            <button type="button" role="radio" aria-checked="false" data-colour="rose" data-says="ローズ。カラーパネルで選びました。" style="--c:#C4688E" tabindex="-1"><span class="sr">ローズ</span></button>
+          </div>
+          <p class="says" id="says" aria-live="polite">描かれたままの青灰色。</p>
+        </div>
+        <div class="colour-stage">
+          <img class="is-on" data-colour="drawn" src="../assets/colour/range-drawn.jpg" width="1000" height="688" alt="並んだ2つの山並み。左は青灰色、右はコーラル色で、下に森と湖があります。" loading="lazy">
+          <img data-colour="coral" src="../assets/colour/range-coral.jpg" width="1000" height="688" alt="" loading="lazy">
+          <img data-colour="violet" src="../assets/colour/range-violet.jpg" width="1000" height="688" alt="" loading="lazy">
+          <img data-colour="green" src="../assets/colour/range-green.jpg" width="1000" height="688" alt="" loading="lazy">
+          <img data-colour="rose" src="../assets/colour/range-rose.jpg" width="1000" height="688" alt="" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- Palettes -->
+    <section class="palettes" id="palettes">
+      <div class="wrap">
+        <div class="section-head palette-text">
+          <p class="eyebrow">パレット</p>
+          <h2>1枚の色を変えたら、<br>残りも全部。</h2>
+          <p>1枚の画像でいくつかの色を変え、その変更をパレットとして保存します。ワンクリックでほかの画像に適用したり、一括書き出しでフォルダごと適用したり。変えた色に近い色は、陰影ごとついてきます。触れなかった色はそのままです。</p>
+        </div>
+        <div class="toggle" role="radiogroup" aria-label="どの色にするか">
+          <button type="button" role="radio" aria-checked="true" data-look="drawn">描いたまま</button>
+          <button type="button" role="radio" aria-checked="false" data-look="dusk" tabindex="-1">夕暮れパレット</button>
+        </div>
+        <div class="palette-row" id="palette-row" data-look="drawn">
+          <figure style="--r:1"><img src="../assets/palette/jug-drawn.jpg" width="700" height="700" alt="水差しと小枝の絵の角をめくっている女性。" loading="lazy"><img class="dusk" src="../assets/palette/jug-dusk.jpg" width="700" height="700" alt="" loading="lazy"></figure>
+          <figure style="--r:1"><img src="../assets/palette/mountains-drawn.jpg" width="700" height="700" alt="山の絵の下でカラースライダーをドラッグしている女性。" loading="lazy"><img class="dusk" src="../assets/palette/mountains-dusk.jpg" width="700" height="700" alt="" loading="lazy"></figure>
+          <figure style="--r:1"><img src="../assets/palette/sailing-drawn.jpg" width="700" height="700" alt="青緑の海に浮かぶ帆船の周りに額縁を持つ女性。" loading="lazy"><img class="dusk" src="../assets/palette/sailing-dusk.jpg" width="700" height="700" alt="" loading="lazy"></figure>
+          <figure style="--r:1.5"><img src="../assets/palette/lighthouse-drawn.jpg" width="700" height="467" alt="崖の上の灯台が映った大きなモニターの前にいる2人。" loading="lazy"><img class="dusk" src="../assets/palette/lighthouse-dusk.jpg" width="700" height="467" alt="" loading="lazy"></figure>
+        </div>
+        <p class="note" id="palette-says" aria-live="polite" data-drawn="描いたまま。夕暮れは、灯台の画像で行った4つの色の変更を、一括で4枚すべてに適用したものです。" data-dusk="夕暮れパレット。灯台の画像で作り、一括で4枚すべてに適用しました。手で塗り直したところはありません。">描いたまま。夕暮れは、灯台の画像で行った4つの色の変更を、一括で4枚すべてに適用したものです。</p>
+      </div>
+    </section>
+
+    <!-- Batch Export and animation kits -->
+    <section class="paper" id="batch">
+      <div class="wrap">
+        <div class="batch">
+          <div class="batch-text">
+            <p class="eyebrow">一括書き出し</p>
+            <h2>お茶をいれている間に、<br>フォルダまるごと。</h2>
+            <p>画像のフォルダを1つ、または複数選び、それぞれから何がほしいかにチェックを入れます。レイヤーに名前の付いたSVG、レイヤーごとのSVGが入ったフォルダ、アニメーションキット、あとで手直しするためのプロジェクト。お好みでパレットを加えると、ファイル名にパレットの名前が付きます。</p>
+            <p class="note">各画像はメインウインドウの設定で分割され、リストにはレイヤーがいくつできたか、どれだけ一致しているかが表示されます。</p>
+          </div>
+          <figure class="window batch-window"><img src="../assets/shots/batch.jpg" width="1000" height="1000" alt="一括書き出しのウインドウ。水差し、灯台、山、帆船の4枚が完了し、それぞれレイヤー数と96.1%〜98.2%の一致率が表示されています。(英語版の画面)" loading="lazy"></figure>
+        </div>
+
+        <div class="kit" id="kit">
+          <div class="kit-text">
+            <p class="eyebrow">アニメーションキット</p>
+            <h3>パーツごとに切り抜いて、すぐ動かせる</h3>
+            <p>アニメーションキットは、レイヤーごとのSVGと、各パーツの位置と回転の中心を記した1つのJSONファイルが入ったフォルダです。PNG Peelは回転の中心を各パーツの根元に置きます。移動ツールを使えば、どこにでもドラッグできます。</p>
+            <p>「きれいな縁」をオンにすると、各パーツが描かれていた下地の色が縁から取り除かれます。どこに動かしても、縁はやわらかいまま、背景の色がにじみません。</p>
+            <p>これは帆船をキットにしたものです。回転の中心は各パーツが回るはずの場所までドラッグしてあり、ここでは各パーツがファイルに記された中心で回っています。</p>
+<pre class="json" aria-label="キットのJSONファイルの一部"><code>{
+  "name": "Sail",
+  "file": "parts/12-sail.svg",
+  "x": 68, "y": 3,
+  "width": 242, "height": 324,
+  "pivot": { "x": 312, "y": 320 }
+}</code></pre>
+          </div>
+          <ul class="kit-parts">
+            <li data-part="sail" style="--x:68;--y:3;--w:242;--h:324;--px:312;--py:320"><div class="part"><img src="../assets/kit/sail.png" width="484" height="648" alt="" loading="lazy"><i class="pivot" aria-hidden="true"></i></div><span>帆</span></li>
+            <li data-part="jib" style="--x:305;--y:71;--w:135;--h:256;--px:312;--py:320"><div class="part"><img src="../assets/kit/jib.png" width="270" height="512" alt="" loading="lazy"><i class="pivot" aria-hidden="true"></i></div><span>ジブ</span></li>
+            <li data-part="hull" style="--x:26;--y:0;--w:438;--h:409;--px:260;--py:404"><div class="part"><img src="../assets/kit/hull.png" width="876" height="818" alt="" loading="lazy"><i class="pivot" aria-hidden="true"></i></div><span>船体</span></li>
+            <li data-part="waves" style="--x:10;--y:378;--w:480;--h:47;--px:250;--py:452"><div class="part"><img src="../assets/kit/waves.png" width="960" height="94" alt="" loading="lazy"><i class="pivot" aria-hidden="true"></i></div><span>波</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Good to know -->
+    <section class="know">
+      <div class="wrap">
+        <ul class="cards">
+          <li>
+            <h3>自分の仕事を確かめる</h3>
+            <p>レイヤーが元の画像とどれだけ一致しているかが表示されるので、2つのウインドウを見比べる必要はありません。</p>
+          </li>
+          <li>
+            <h3>何も捨てない</h3>
+            <p>移動、変形、色の変更をしたものは、トレースしたときの状態に戻せます。切り取りは隠すだけで、削除はしません。そして、どの操作も取り消せます。</p>
+          </li>
+          <li>
+            <h3>Macの中だけで完結</h3>
+            <p>画像がどこかにアップロードされることはありません。作るアカウントも、サインインするものもありません。</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Price -->
+    <section class="price" id="price">
+      <div class="wrap price-row">
+        <div class="price-text">
+          <p class="eyebrow">価格</p>
+          <h2>1週間試して、<br>気に入ったらずっと。</h2>
+          <p>無料体験では、アプリのすべてを7日間使えます。気に入ったら、1回の支払いであなたのものに。サブスクリプションも、更新もありません。</p>
+        </div>
+        <div class="ticket">
+          <img src="../assets/icon-512.png" width="96" height="96" alt="" loading="lazy">
+          <p class="ticket-name">PNG Peel</p>
+          <p class="amount"><span>1回</span>の支払いだけ</p>
+          <ul>
+            <li>まずは7日間無料</li>
+            <li>7つのツールすべて</li>
+            <li>画像もSVGも好きなだけ</li>
+            <li>Appleシリコン搭載のMac、macOS 14以降</li>
+          </ul>
+          <a class="button block" href="#price" data-action="download">無料体験版をダウンロード</a>
+          <a class="button block ghost" href="#price" data-action="buy">PNG Peelを購入</a>
+          <p class="soon" id="soon" role="status" data-buy="ストアはまだ開いていません。PNG Peelはまもなくここで販売を開始します。" data-download="ダウンロードはまだ準備中です。まもなくここに置きます。" hidden></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Questions -->
+    <section class="questions" id="questions">
+      <div class="wrap narrow">
+        <h2>よくある質問</h2>
+        <details>
+          <summary>どんな画像に向いていますか?</summary>
+          <p>PNG PeelはPNG・WebP・JPEGの画像を開けます。いちばん得意なのは描かれたアートワーク、つまりイラスト、ロゴ、アイコン、ステッカーなど、はっきり分かれたパーツでできている画像です。</p>
+        </details>
+        <details>
+          <summary>何が得られますか?</summary>
+          <p>画像のパーツごとに名前付きレイヤーが入ったSVGファイルです。レイヤーはInkscapeではレイヤーとして、ほかのエディタでは名前付きグループとして表示されます。各レイヤーを個別のSVGとして書き出すこともできます。</p>
+        </details>
+        <details>
+          <summary>フォルダ単位で処理できますか?</summary>
+          <p>はい。一括書き出しは、選んだフォルダの画像をすべて分割し、それぞれについてチェックを入れたもの、つまりSVG、レイヤー、アニメーションキット、プロジェクトを保存します。途中で全部にパレットを適用することもできます。</p>
+        </details>
+        <details>
+          <summary>7日間が過ぎたらどうなりますか?</summary>
+          <p>無料体験はアプリのすべてで、出し惜しみはありません。7日後も使い続けるには購入が必要です。支払いは1回だけ。</p>
+        </details>
+        <details>
+          <summary>サブスクリプションですか?</summary>
+          <p>いいえ。1回支払えば、アプリはあなたのものです。</p>
+        </details>
+        <details>
+          <summary>どのMacで動きますか?</summary>
+          <p>Appleシリコン搭載で、macOS 14以降のMacなら動きます。</p>
+        </details>
+        <details>
+          <summary>画像がMacの外に出ることはありますか?</summary>
+          <p>いいえ。処理はすべてMacの中で行われ、インターネット接続なしで動きます。</p>
+        </details>
+        <details>
+          <summary>あとで続きから作業できますか?</summary>
+          <p>はい。作業をPNG Peelのプロジェクトとして保存すれば、レイヤー、その名前、加えた変更がすべて残ります。</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-row">
+      <a class="brand" href="#top" aria-label="ページの先頭へ">
+        <img src="../assets/onion.svg" alt="" width="28" height="28">
+        <span>PNG Peel</span>
+      </a>
+      <nav class="foot-links" aria-label="その他">
+        <a href="support.html">サポート</a>
+        <a href="privacy.html">プライバシー</a>
+        <a href="mailto:support@pngpeel.com">support@pngpeel.com</a>
+      </nav>
+      <p>© 2026 PNG Peel. Macのために作りました。</p>
+    </div>
+  <!-- langs:foot --><div class="wrap foot-langs"><nav aria-label="言語"><a href="/" hreflang="en-GB" lang="en-GB">English</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a><a href="/ja/" hreflang="ja" lang="ja" aria-current="true">日本語</a></nav></div><!-- /langs:foot -->
+  </footer>
+
+  <script src="../script.js" defer></script>
+</body>
+</html>

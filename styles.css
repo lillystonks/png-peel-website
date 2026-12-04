@@ -442,3 +442,49 @@ details p { color: var(--ink-soft); padding: 0 44px 22px 0; }
   .colour-stage img, .button, .palette-row .dusk { transition: none; }
   .part { animation: none; }
 }
+
+/* ---- languages: the globe menu, the list along the foot, the "also in" bar ---- */
+.langs { position: relative; border: 0; flex: none; }
+.langs:last-child { border-bottom: 0; }
+.top-nav + .langs { margin-left: -12px; }
+.langs summary {
+  display: flex; align-items: center; gap: 6px; padding: 8px 10px; border-radius: 9px;
+  color: var(--ink-soft); font: 600 0.92rem/1 var(--plain);
+}
+.langs summary::after, .langs[open] summary::after { content: none; }
+.langs summary:hover, .langs[open] summary { color: var(--ink); background: var(--raised); }
+.langs summary svg { width: 19px; height: 19px; }
+.langs-list {
+  position: absolute; right: 0; top: calc(100% + 8px); z-index: 30; min-width: 170px;
+  display: grid; padding: 6px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.4);
+}
+.langs-list a { color: var(--ink); text-decoration: none; padding: 9px 12px; border-radius: 9px; font-size: 0.97rem; }
+.langs-list a:hover { background: var(--raised); }
+.langs-list a[aria-current] { color: var(--peach); }
+.foot-langs { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); }
+.foot-langs nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.foot-langs a { color: var(--ink-soft); text-decoration: none; font-size: 0.92rem; }
+.foot-langs a:hover, .foot-langs a[aria-current] { color: var(--peach); }
+.lang-hint {
+  position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 14px;
+  padding: 10px 48px 10px 16px; background: var(--peach); color: var(--paper-ink); font-size: 0.98rem;
+}
+.lang-hint a { color: var(--paper-ink); font-weight: 700; }
+.lang-hint button {
+  position: absolute; right: 10px; top: 50%; transform: translateY(-50%); border: 0; background: none;
+  font-size: 1.5rem; line-height: 1; cursor: pointer; color: var(--paper-ink); padding: 4px 8px;
+}
+@media (max-width: 720px) {
+  .top-nav + .langs { margin-left: auto; }
+  .langs summary { padding: 6px 6px; }
+}
+@media (max-width: 380px) { .langs summary span { display: none; } }
+/* Translated pages say "one payment" where the English page gives the price. */
+html:not([lang^="en"]) .amount span { font-size: clamp(2.2rem, 4.4vw, 2.8rem); }
+/* Section names are longer in most other languages: they leave the bar a little sooner. */
+.top-nav a { white-space: nowrap; }
+@media (max-width: 960px) {
+  html:not([lang^="en"]) .top-nav { display: none; }
+  html:not([lang^="en"]) .top-nav + .langs { margin-left: auto; }
+}
