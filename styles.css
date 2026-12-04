@@ -340,7 +340,7 @@ input[type="range"]::-moz-range-thumb { width: 22px; height: 22px; border-radius
   box-shadow: 0 40px 80px -40px rgba(0, 0, 0, 0.8);
   text-align: center;
 }
-.ticket img { margin: 0 auto; border-radius: 22px; box-shadow: 0 12px 26px -12px rgba(23, 24, 35, 0.6); }
+.ticket img { margin: 0 auto; filter: drop-shadow(0 10px 12px rgba(23, 24, 35, 0.35)); }
 .ticket-name { font: 800 1.3rem/1 var(--round); margin-top: 16px; }
 .amount { margin-top: 10px; color: var(--paper-soft); font-weight: 600; }
 .amount span { font: 800 clamp(3rem, 6vw, 3.8rem)/1 var(--round); letter-spacing: -0.03em; color: var(--paper-ink); margin-right: 6px; }
